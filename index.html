@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תוכנית אימונים ביתית</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#0f0f0f;color:#e8e8e8;padding:24px 16px;max-width:500px;margin:0 auto;line-height:1.5;min-height:100vh}
+
+.hdr{text-align:center;margin-bottom:32px;padding-bottom:20px;border-bottom:1px solid #222}
+.hdr h1{font-size:26px;color:#fff;margin-bottom:6px;letter-spacing:-0.5px}
+.hdr .sub{color:#888;font-size:14px;font-weight:500}
+
+.cards{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+
+.card{
+  display:flex;align-items:center;gap:16px;
+  background:#1a1a1a;border-radius:14px;padding:18px 16px;
+  text-decoration:none;color:inherit;
+  border-right:4px solid var(--accent);
+  transition:background 0.15s ease, transform 0.1s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.card:active{background:#252525;transform:scale(0.98)}
+
+.day-circle{
+  width:48px;height:48px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:20px;color:#fff;
+  background:var(--accent);flex-shrink:0;
+}
+
+.card-info{flex:1;min-width:0}
+.card-name{font-weight:700;font-size:17px;color:#fff;margin-bottom:3px}
+.card-muscles{font-size:13px;color:#888;margin-bottom:4px}
+.card-meta{display:flex;align-items:center;gap:6px;font-size:12px;color:#555}
+.card-meta svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2}
+
+.chevron{flex-shrink:0;color:#333;margin-right:-4px}
+.chevron svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2}
+
+.rotation{
+  text-align:center;padding:16px;
+  background:#141414;border-radius:12px;
+  margin-bottom:16px;
+}
+.rotation-label{font-size:11px;color:#555;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;font-weight:600}
+.rotation-days{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+.rot-day{
+  width:34px;height:34px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:13px;color:#fff;
+}
+.rot-arrow{color:#333;font-size:14px;font-weight:400}
+.rot-rest{
+  background:#222;color:#555;font-size:11px;font-weight:600;
+  padding:6px 12px;border-radius:20px;
+}
+
+.footer{text-align:center;padding-top:16px;color:#333;font-size:11px}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <h1>תוכנית אימונים ביתית</h1>
+  <div class="sub">גל · מרץ 2026</div>
+</div>
+
+<div class="cards">
+
+  <a href="workout_a_push.html" class="card" style="--accent:#2563eb">
+    <div class="day-circle">A</div>
+    <div class="card-info">
+      <div class="card-name">דחיפה</div>
+      <div class="card-muscles">חזה, כתפיים, טרייספס</div>
+      <div class="card-meta">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        45-50 דקות · 22 סטים
+      </div>
+    </div>
+    <div class="chevron"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+  </a>
+
+  <a href="workout_b_pull.html" class="card" style="--accent:#10b981">
+    <div class="day-circle">B</div>
+    <div class="card-info">
+      <div class="card-name">משיכה</div>
+      <div class="card-muscles">גב, ביצפס, כתף אחורית</div>
+      <div class="card-meta">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        40-45 דקות · 23 סטים
+      </div>
+    </div>
+    <div class="chevron"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+  </a>
+
+  <a href="workout_c_legs.html" class="card" style="--accent:#f59e0b">
+    <div class="day-circle">C</div>
+    <div class="card-info">
+      <div class="card-name">רגליים</div>
+      <div class="card-muscles">קוואדריספס, ירכיים, ישבן, שוקיים</div>
+      <div class="card-meta">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        40-45 דקות · 20 סטים
+      </div>
+    </div>
+    <div class="chevron"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+  </a>
+
+  <a href="workout_d_cardio_core.html" class="card" style="--accent:#ec4899">
+    <div class="day-circle">D</div>
+    <div class="card-info">
+      <div class="card-name">קרדיו + קור</div>
+      <div class="card-muscles">חבל קפיצה, מדרגות, בטן, גב תחתון</div>
+      <div class="card-meta">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        40-45 דקות
+      </div>
+    </div>
+    <div class="chevron"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+  </a>
+
+</div>
+
+<div class="rotation">
+  <div class="rotation-label">רוטציה שבועית</div>
+  <div class="rotation-days">
+    <div class="rot-day" style="background:#2563eb">A</div>
+    <span class="rot-arrow">←</span>
+    <div class="rot-day" style="background:#10b981">B</div>
+    <span class="rot-arrow">←</span>
+    <div class="rot-day" style="background:#f59e0b">C</div>
+    <span class="rot-arrow">←</span>
+    <div class="rot-day" style="background:#ec4899">D</div>
+    <span class="rot-arrow">←</span>
+    <div class="rot-day" style="background:#2563eb">A</div>
+    <span class="rot-arrow">←</span>
+    <div class="rot-rest">מנוחה</div>
+  </div>
+</div>
+
+<div class="footer">Cut Phase · מרץ–יוני 2026</div>
+
+</body>
+</html>
